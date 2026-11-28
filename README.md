@@ -2,6 +2,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [ztunnel: Program in-pod iptables rules via the agent's iptables runner](https://github.com/cilium/cilium/pull/50323) on [cilium/cilium](https://github.com/cilium/cilium) (today)
 - [allocator: Don't insert out-of-range IDs into the pool](https://github.com/cilium/cilium/pull/50294) on [cilium/cilium](https://github.com/cilium/cilium) (2 days ago)
 - [docs: Remove `fromRequires`/`toRequires` policy documentation](https://github.com/cilium/cilium/pull/50246) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
 - [iptables: Remove AWS VPC CNI rules from the agent, not a postStart hook](https://github.com/cilium/cilium/pull/49858) on [cilium/cilium](https://github.com/cilium/cilium) (3 weeks ago)
@@ -21,4 +22,3 @@
 - [datapath: Fix NAT46x64 gateway prefix conversion panic](https://github.com/cilium/cilium/pull/49177) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [compilers: Bump to ubuntu 26.04](https://github.com/cilium/image-tools/pull/567) on [cilium/image-tools](https://github.com/cilium/image-tools) (1 month ago)
 - [Test native ci](https://github.com/HadrienPatte/image-tools/pull/1) on [HadrienPatte/image-tools](https://github.com/HadrienPatte/image-tools) (1 month ago)
-- [ipam: Remove `--bypass-ip-availability-upon-restore` flag](https://github.com/cilium/cilium/pull/49135) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
