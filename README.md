@@ -2,6 +2,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [trigger: Remove the 1s ticker and fix `MinInterval` edge cases](https://github.com/cilium/cilium/pull/50337) on [cilium/cilium](https://github.com/cilium/cilium) (today)
 - [ztunnel: Program in-pod iptables rules via the agent's iptables runner](https://github.com/cilium/cilium/pull/50323) on [cilium/cilium](https://github.com/cilium/cilium) (1 day ago)
 - [allocator: Don't insert out-of-range IDs into the pool](https://github.com/cilium/cilium/pull/50294) on [cilium/cilium](https://github.com/cilium/cilium) (3 days ago)
 - [docs: Remove `fromRequires`/`toRequires` policy documentation](https://github.com/cilium/cilium/pull/50246) on [cilium/cilium](https://github.com/cilium/cilium) (5 days ago)
@@ -21,4 +22,3 @@
 - [k8s: Use omitzero for struct fields of CiliumNode and CiliumEndpoint](https://github.com/cilium/cilium/pull/49220) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [datapath: Fix NAT46x64 gateway prefix conversion panic](https://github.com/cilium/cilium/pull/49177) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [compilers: Bump to ubuntu 26.04](https://github.com/cilium/image-tools/pull/567) on [cilium/image-tools](https://github.com/cilium/image-tools) (1 month ago)
-- [Test native ci](https://github.com/HadrienPatte/image-tools/pull/1) on [HadrienPatte/image-tools](https://github.com/HadrienPatte/image-tools) (1 month ago)
