@@ -2,6 +2,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [operator/ipam: Don't block pool maintenance on the NodeManager mutex for instances API readiness](https://github.com/cilium/cilium/pull/50360) on [cilium/cilium](https://github.com/cilium/cilium) (today)
 - [trigger: Remove the 1s ticker and fix `MinInterval` edge cases](https://github.com/cilium/cilium/pull/50337) on [cilium/cilium](https://github.com/cilium/cilium) (1 day ago)
 - [ztunnel: Program in-pod iptables rules via the agent's iptables runner](https://github.com/cilium/cilium/pull/50323) on [cilium/cilium](https://github.com/cilium/cilium) (2 days ago)
 - [allocator: Don't insert out-of-range IDs into the pool](https://github.com/cilium/cilium/pull/50294) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
@@ -21,4 +22,3 @@
 - [kvstore: Fix truncated and high-cardinality metric scope labels](https://github.com/cilium/cilium/pull/49249) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [k8s: Use omitzero for struct fields of CiliumNode and CiliumEndpoint](https://github.com/cilium/cilium/pull/49220) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [datapath: Fix NAT46x64 gateway prefix conversion panic](https://github.com/cilium/cilium/pull/49177) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
-- [compilers: Bump to ubuntu 26.04](https://github.com/cilium/image-tools/pull/567) on [cilium/image-tools](https://github.com/cilium/image-tools) (1 month ago)
