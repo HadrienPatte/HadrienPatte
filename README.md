@@ -2,6 +2,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [iptables: Detect the iptables mode in the agent, drop iptables-wrapper](https://github.com/cilium/cilium/pull/50412) on [cilium/cilium](https://github.com/cilium/cilium) (today)
 - [operator/ipam: Don't block pool maintenance on the NodeManager mutex for instances API readiness](https://github.com/cilium/cilium/pull/50360) on [cilium/cilium](https://github.com/cilium/cilium) (2 days ago)
 - [trigger: Remove the 1s ticker and fix `MinInterval` edge cases](https://github.com/cilium/cilium/pull/50337) on [cilium/cilium](https://github.com/cilium/cilium) (3 days ago)
 - [ztunnel: Program in-pod iptables rules via the agent's iptables runner](https://github.com/cilium/cilium/pull/50323) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
@@ -21,4 +22,3 @@
 - [golangci-lint: Set max issues parameters](https://github.com/cilium/cilium/pull/49265) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [kvstore: Fix truncated and high-cardinality metric scope labels](https://github.com/cilium/cilium/pull/49249) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [k8s: Use omitzero for struct fields of CiliumNode and CiliumEndpoint](https://github.com/cilium/cilium/pull/49220) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
-- [datapath: Fix NAT46x64 gateway prefix conversion panic](https://github.com/cilium/cilium/pull/49177) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
