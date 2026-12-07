@@ -2,10 +2,10 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Update string-keyed IP indexes to be keyed by `netip` types](https://github.com/cilium/cilium/pull/50497) on [cilium/cilium](https://github.com/cilium/cilium) (2 days ago)
-- [daemon: Remove `restoreExecPermissions`](https://github.com/cilium/cilium/pull/50422) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
-- [iptables: Detect the iptables mode in the agent, drop iptables-wrapper](https://github.com/cilium/cilium/pull/50412) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
-- [operator/ipam: Don't block pool maintenance on the NodeManager mutex for instances API readiness](https://github.com/cilium/cilium/pull/50360) on [cilium/cilium](https://github.com/cilium/cilium) (6 days ago)
+- [Update string-keyed IP indexes to be keyed by `netip` types](https://github.com/cilium/cilium/pull/50497) on [cilium/cilium](https://github.com/cilium/cilium) (3 days ago)
+- [daemon: Remove `restoreExecPermissions`](https://github.com/cilium/cilium/pull/50422) on [cilium/cilium](https://github.com/cilium/cilium) (5 days ago)
+- [iptables: Detect the iptables mode in the agent, drop iptables-wrapper](https://github.com/cilium/cilium/pull/50412) on [cilium/cilium](https://github.com/cilium/cilium) (5 days ago)
+- [operator/ipam: Don't block pool maintenance on the NodeManager mutex for instances API readiness](https://github.com/cilium/cilium/pull/50360) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [trigger: Remove the 1s ticker and fix `MinInterval` edge cases](https://github.com/cilium/cilium/pull/50337) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [ztunnel: Program in-pod iptables rules via the agent's iptables runner](https://github.com/cilium/cilium/pull/50323) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [allocator: Don't insert out-of-range IDs into the pool](https://github.com/cilium/cilium/pull/50294) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
