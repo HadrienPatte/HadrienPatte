@@ -2,6 +2,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [bigtcp: Fix fallback and status reporting when BIG TCP can't be enabled](https://github.com/cilium/cilium/pull/50570) on [cilium/cilium](https://github.com/cilium/cilium) (today)
 - [Update string-keyed IP indexes to be keyed by `netip` types](https://github.com/cilium/cilium/pull/50497) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
 - [daemon: Remove `restoreExecPermissions`](https://github.com/cilium/cilium/pull/50422) on [cilium/cilium](https://github.com/cilium/cilium) (6 days ago)
 - [iptables: Detect the iptables mode in the agent, drop iptables-wrapper](https://github.com/cilium/cilium/pull/50412) on [cilium/cilium](https://github.com/cilium/cilium) (6 days ago)
@@ -21,4 +22,3 @@
 - [api: Migrate `IPListEntry` cidr and hostIP to netip](https://github.com/cilium/cilium/pull/49523) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [vendor: Update `controller-runtime` to `v0.25.2`](https://github.com/cilium/cilium/pull/49478) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [api: Migrate `NodeAddressingElement` ip and alloc-range to netip](https://github.com/cilium/cilium/pull/49425) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
-- [golangci-lint: Set max issues parameters](https://github.com/cilium/cilium/pull/49265) on [cilium/cilium](https://github.com/cilium/cilium) (2 months ago)
