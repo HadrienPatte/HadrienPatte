@@ -2,14 +2,14 @@
 
 #### 🔨 My recent Pull Requests
 
-- [bigtcp: Fix fallback and status reporting when BIG TCP can't be enabled](https://github.com/cilium/cilium/pull/50570) on [cilium/cilium](https://github.com/cilium/cilium) (1 day ago)
-- [Update string-keyed IP indexes to be keyed by `netip` types](https://github.com/cilium/cilium/pull/50497) on [cilium/cilium](https://github.com/cilium/cilium) (5 days ago)
+- [bigtcp: Fix fallback and status reporting when BIG TCP can't be enabled](https://github.com/cilium/cilium/pull/50570) on [cilium/cilium](https://github.com/cilium/cilium) (2 days ago)
+- [Update string-keyed IP indexes to be keyed by `netip` types](https://github.com/cilium/cilium/pull/50497) on [cilium/cilium](https://github.com/cilium/cilium) (6 days ago)
 - [daemon: Remove `restoreExecPermissions`](https://github.com/cilium/cilium/pull/50422) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [iptables: Detect the iptables mode in the agent, drop iptables-wrapper](https://github.com/cilium/cilium/pull/50412) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [operator/ipam: Don't block pool maintenance on the NodeManager mutex for instances API readiness](https://github.com/cilium/cilium/pull/50360) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [trigger: Remove the 1s ticker and fix `MinInterval` edge cases](https://github.com/cilium/cilium/pull/50337) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [ztunnel: Program in-pod iptables rules via the agent's iptables runner](https://github.com/cilium/cilium/pull/50323) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
-- [allocator: Don't insert out-of-range IDs into the pool](https://github.com/cilium/cilium/pull/50294) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
+- [allocator: Don't insert out-of-range IDs into the pool](https://github.com/cilium/cilium/pull/50294) on [cilium/cilium](https://github.com/cilium/cilium) (2 weeks ago)
 - [docs: Remove `fromRequires`/`toRequires` policy documentation](https://github.com/cilium/cilium/pull/50246) on [cilium/cilium](https://github.com/cilium/cilium) (2 weeks ago)
 - [iptables: Remove AWS VPC CNI rules from the agent, not a postStart hook](https://github.com/cilium/cilium/pull/49858) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [clustermesh-apiserver: Fix stale IP entries after a namespace resync races with a CiliumEndpoint deletion](https://github.com/cilium/cilium/pull/49825) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
