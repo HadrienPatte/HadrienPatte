@@ -2,8 +2,8 @@
 
 #### 🔨 My recent Pull Requests
 
-- [bigtcp: Fix fallback and status reporting when BIG TCP can't be enabled](https://github.com/cilium/cilium/pull/50570) on [cilium/cilium](https://github.com/cilium/cilium) (2 days ago)
-- [Update string-keyed IP indexes to be keyed by `netip` types](https://github.com/cilium/cilium/pull/50497) on [cilium/cilium](https://github.com/cilium/cilium) (6 days ago)
+- [bigtcp: Fix fallback and status reporting when BIG TCP can't be enabled](https://github.com/cilium/cilium/pull/50570) on [cilium/cilium](https://github.com/cilium/cilium) (3 days ago)
+- [Update string-keyed IP indexes to be keyed by `netip` types](https://github.com/cilium/cilium/pull/50497) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [daemon: Remove `restoreExecPermissions`](https://github.com/cilium/cilium/pull/50422) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [iptables: Detect the iptables mode in the agent, drop iptables-wrapper](https://github.com/cilium/cilium/pull/50412) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [operator/ipam: Don't block pool maintenance on the NodeManager mutex for instances API readiness](https://github.com/cilium/cilium/pull/50360) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
