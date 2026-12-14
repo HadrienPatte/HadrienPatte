@@ -2,6 +2,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [hubble/dropeventemitter: use nil-safe getters for flow fields](https://github.com/cilium/cilium/pull/50724) on [cilium/cilium](https://github.com/cilium/cilium) (today)
 - [ipam: Move agent IPAM options into an ipam.Config cell config](https://github.com/cilium/cilium/pull/50700) on [cilium/cilium](https://github.com/cilium/cilium) (1 day ago)
 - [clustermesh-apiserver: Fix lost deletes in the service, EndpointSlice and ServiceExport synchronizers](https://github.com/cilium/cilium/pull/50675) on [cilium/cilium](https://github.com/cilium/cilium) (2 days ago)
 - [:sparkles: Allow oneOf markers to emit OpenAPI validation instead of CEL](https://github.com/kubernetes-sigs/controller-tools/pull/1577) on [kubernetes-sigs/controller-tools](https://github.com/kubernetes-sigs/controller-tools) (3 days ago)
@@ -21,4 +22,3 @@
 - [k8s: Validate `CiliumPodIPPool` reserved ranges at admission](https://github.com/cilium/cilium/pull/49731) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [ipam: Scope a node's instance sync to that node instead of resyncing the whole cluster](https://github.com/cilium/cilium/pull/49687) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [api: Migrate cgroup pod `ips` and NAT46x64 gateway `prefixes` to netip](https://github.com/cilium/cilium/pull/49628) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
-- [ci: Build images on native arch](https://github.com/cilium/image-tools/pull/580) on [cilium/image-tools](https://github.com/cilium/image-tools) (1 month ago)
