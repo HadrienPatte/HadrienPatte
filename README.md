@@ -2,6 +2,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [api: Update go-swagger to v0.38.0 and serve the REST APIs from a shared server](https://github.com/cilium/cilium/pull/50929) on [cilium/cilium](https://github.com/cilium/cilium) (today)
 - [Use go-jose v4 in bundleformat](https://github.com/spiffe/spire-plugin-sdk/pull/101) on [spiffe/spire-plugin-sdk](https://github.com/spiffe/spire-plugin-sdk) (today)
 - [ipam: Make deleting an unknown pool a no-op](https://github.com/cilium/cilium/pull/50875) on [cilium/cilium](https://github.com/cilium/cilium) (3 days ago)
 - [hubble/dropeventemitter: use nil-safe getters for flow fields](https://github.com/cilium/cilium/pull/50724) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
@@ -21,4 +22,3 @@
 - [clustermesh-apiserver: Fix stale IP entries after a namespace resync races with a CiliumEndpoint deletion](https://github.com/cilium/cilium/pull/49825) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [build: Update iptables-wrapper to v4](https://github.com/cilium/cilium/pull/49819) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
 - [operator: Drop duplicate `CiliumEndpoint` and `Pod` informers from the unmanaged pods controller](https://github.com/cilium/cilium/pull/49761) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
-- [k8s: Validate `CiliumPodIPPool` reserved ranges at admission](https://github.com/cilium/cilium/pull/49731) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
