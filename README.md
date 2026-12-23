@@ -2,17 +2,17 @@
 
 #### 🔨 My recent Pull Requests
 
-- [api: Update go-swagger to v0.38.0 and serve the REST APIs from a shared server](https://github.com/cilium/cilium/pull/50929) on [cilium/cilium](https://github.com/cilium/cilium) (1 day ago)
-- [Use go-jose v4 in bundleformat](https://github.com/spiffe/spire-plugin-sdk/pull/101) on [spiffe/spire-plugin-sdk](https://github.com/spiffe/spire-plugin-sdk) (1 day ago)
-- [ipam: Make deleting an unknown pool a no-op](https://github.com/cilium/cilium/pull/50875) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
+- [api: Update go-swagger to v0.38.0 and serve the REST APIs from a shared server](https://github.com/cilium/cilium/pull/50929) on [cilium/cilium](https://github.com/cilium/cilium) (2 days ago)
+- [Use go-jose v4 in bundleformat](https://github.com/spiffe/spire-plugin-sdk/pull/101) on [spiffe/spire-plugin-sdk](https://github.com/spiffe/spire-plugin-sdk) (2 days ago)
+- [ipam: Make deleting an unknown pool a no-op](https://github.com/cilium/cilium/pull/50875) on [cilium/cilium](https://github.com/cilium/cilium) (5 days ago)
 - [hubble/dropeventemitter: use nil-safe getters for flow fields](https://github.com/cilium/cilium/pull/50724) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [ipam: Move agent IPAM options into an ipam.Config cell config](https://github.com/cilium/cilium/pull/50700) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [clustermesh-apiserver: Fix lost deletes in the service, EndpointSlice and ServiceExport synchronizers](https://github.com/cilium/cilium/pull/50675) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [:sparkles: Allow oneOf markers to emit OpenAPI validation instead of CEL](https://github.com/kubernetes-sigs/controller-tools/pull/1577) on [kubernetes-sigs/controller-tools](https://github.com/kubernetes-sigs/controller-tools) (1 week ago)
 - [bigtcp: Fix fallback and status reporting when BIG TCP can't be enabled](https://github.com/cilium/cilium/pull/50570) on [cilium/cilium](https://github.com/cilium/cilium) (2 weeks ago)
 - [Update string-keyed IP indexes to be keyed by `netip` types](https://github.com/cilium/cilium/pull/50497) on [cilium/cilium](https://github.com/cilium/cilium) (2 weeks ago)
-- [daemon: Remove `restoreExecPermissions`](https://github.com/cilium/cilium/pull/50422) on [cilium/cilium](https://github.com/cilium/cilium) (2 weeks ago)
-- [iptables: Detect the iptables mode in the agent, drop iptables-wrapper](https://github.com/cilium/cilium/pull/50412) on [cilium/cilium](https://github.com/cilium/cilium) (2 weeks ago)
+- [daemon: Remove `restoreExecPermissions`](https://github.com/cilium/cilium/pull/50422) on [cilium/cilium](https://github.com/cilium/cilium) (3 weeks ago)
+- [iptables: Detect the iptables mode in the agent, drop iptables-wrapper](https://github.com/cilium/cilium/pull/50412) on [cilium/cilium](https://github.com/cilium/cilium) (3 weeks ago)
 - [operator/ipam: Don't block pool maintenance on the NodeManager mutex for instances API readiness](https://github.com/cilium/cilium/pull/50360) on [cilium/cilium](https://github.com/cilium/cilium) (3 weeks ago)
 - [trigger: Remove the 1s ticker and fix `MinInterval` edge cases](https://github.com/cilium/cilium/pull/50337) on [cilium/cilium](https://github.com/cilium/cilium) (3 weeks ago)
 - [ztunnel: Program in-pod iptables rules via the agent's iptables runner](https://github.com/cilium/cilium/pull/50323) on [cilium/cilium](https://github.com/cilium/cilium) (3 weeks ago)
