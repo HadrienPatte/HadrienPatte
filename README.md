@@ -2,7 +2,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Fix discarded joined errors](https://github.com/cilium/cilium/pull/50978) on [cilium/cilium](https://github.com/cilium/cilium) (5 days ago)
+- [Fix discarded joined errors](https://github.com/cilium/cilium/pull/50978) on [cilium/cilium](https://github.com/cilium/cilium) (6 days ago)
 - [api: Update go-swagger to v0.38.0 and serve the REST APIs from a shared server](https://github.com/cilium/cilium/pull/50929) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
 - [Use go-jose v4 in bundleformat](https://github.com/spiffe/spire-plugin-sdk/pull/101) on [spiffe/spire-plugin-sdk](https://github.com/spiffe/spire-plugin-sdk) (1 week ago)
 - [ipam: Make deleting an unknown pool a no-op](https://github.com/cilium/cilium/pull/50875) on [cilium/cilium](https://github.com/cilium/cilium) (1 week ago)
